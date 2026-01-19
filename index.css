@@ -1,0 +1,205 @@
+body {
+    background-color: #0A1117;
+    font-family: "Lato", sans-serif;
+    color: white
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo-pink {
+    color: white;
+}
+
+.logo-goose {
+    color: #D4B5E8;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.login {
+    background-color: #2A3B47;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+}
+
+.title {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.title h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.subtitle p {
+    font-size: 45px;
+    color: #6B7C8D;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.telegram-btn {
+    background-color: #F4BE37;
+    color: black;
+    padding: 16px 32px;
+    border-radius: 12px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.email-btn {
+    background-color: #D4B5E8;
+    color: black;
+    padding: 16px 32px;
+    border-radius: 12px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.telegram-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.email-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.telegram-title {
+    margin: 0;
+    font-size: 16px;
+}
+
+.telegram-text {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+}
+
+.email-title {
+    margin: 0;
+    font-size: 16px;
+}
+
+.email-text {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+}
+
+
+.form-box {
+    width: 500px;
+    margin: 80px auto;
+    background-color: #0F1B24;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.form-box h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+    width: 100%;
+    background-color: #0B1419;
+    border: 1px solid #1A2A35;
+    border-radius: 8px;
+    padding: 14px;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.form-box textarea {
+    height: 150px;
+}
+
+.send-btn {
+    background-color: #D4B5E8;
+    color: black;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #0F1B24;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    position: relative;
+}
+
+.footer-links {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.footer-link-yellow {
+    color: #F4BE37;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    position: absolute;
+    right: 40px;
+}
+
+.icon {
+    width: 35px;
+    height: 35px;
+}
